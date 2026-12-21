@@ -86,3 +86,4 @@ echo "[QQXC] 启动服务（端口 $PORT）…  Ctrl+C 停止"
 exec "$VENV_PY" launcher.py "$PORT"
 
 # ---------- 6. 测试----------
+# ---------- 7. 测试2 ---------
